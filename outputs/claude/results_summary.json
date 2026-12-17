@@ -1,0 +1,149 @@
+{
+  "cleaning_audit": {
+    "rows_raw": 776,
+    "rows_before_dedup": 776,
+    "exact_duplicates_removed": 8,
+    "rows_final": 768,
+    "missing_counts_final": {
+      "Pregnancies": 25,
+      "Glucose": 39,
+      "BloodPressure": 63,
+      "SkinThickness": 227,
+      "Insulin": 410,
+      "BMI": 30,
+      "DiabetesPedigreeFunction": 0,
+      "Age": 2
+    }
+  },
+  "splits": {
+    "80_20": {
+      "RandomForest": {
+        "best_params": {
+          "clf__n_estimators": 150,
+          "clf__min_samples_split": 8,
+          "clf__min_samples_leaf": 1,
+          "clf__max_features": "log2",
+          "clf__max_depth": 4
+        },
+        "cv_best_roc_auc": 0.8312998338870432,
+        "test_metrics": {
+          "accuracy": 0.7337662337662337,
+          "precision": 0.5970149253731343,
+          "recall": 0.7407407407407407,
+          "f1": 0.6611570247933884,
+          "roc_auc": 0.8116666666666666,
+          "pr_auc": 0.6988487587999158,
+          "log_loss": 0.5123763745271656
+        }
+      },
+      "XGBoost": {
+        "best_params": {
+          "clf__subsample": 1.0,
+          "clf__reg_lambda": 5.0,
+          "clf__reg_alpha": 0.5,
+          "clf__n_estimators": 250,
+          "clf__min_child_weight": 3,
+          "clf__max_depth": 2,
+          "clf__learning_rate": 0.02,
+          "clf__colsample_bytree": 0.85
+        },
+        "cv_best_roc_auc": 0.8305945459579182,
+        "test_metrics": {
+          "accuracy": 0.7402597402597403,
+          "precision": 0.6,
+          "recall": 0.7777777777777778,
+          "f1": 0.6774193548387096,
+          "roc_auc": 0.8077777777777777,
+          "pr_auc": 0.6920684865402489,
+          "log_loss": 0.5222148895263672
+        }
+      }
+    },
+    "75_25": {
+      "RandomForest": {
+        "best_params": {
+          "clf__n_estimators": 150,
+          "clf__min_samples_split": 5,
+          "clf__min_samples_leaf": 6,
+          "clf__max_features": "sqrt",
+          "clf__max_depth": 4
+        },
+        "cv_best_roc_auc": 0.8293463414634147,
+        "test_metrics": {
+          "accuracy": 0.7083333333333334,
+          "precision": 0.5632183908045977,
+          "recall": 0.7313432835820896,
+          "f1": 0.6363636363636364,
+          "roc_auc": 0.8226865671641791,
+          "pr_auc": 0.7029701453316488,
+          "log_loss": 0.5017974581558983
+        }
+      },
+      "XGBoost": {
+        "best_params": {
+          "clf__subsample": 0.85,
+          "clf__reg_lambda": 1.0,
+          "clf__reg_alpha": 1.0,
+          "clf__n_estimators": 100,
+          "clf__min_child_weight": 3,
+          "clf__max_depth": 2,
+          "clf__learning_rate": 0.02,
+          "clf__colsample_bytree": 0.85
+        },
+        "cv_best_roc_auc": 0.8298829268292682,
+        "test_metrics": {
+          "accuracy": 0.7447916666666666,
+          "precision": 0.6125,
+          "recall": 0.7313432835820896,
+          "f1": 0.6666666666666666,
+          "roc_auc": 0.8129552238805969,
+          "pr_auc": 0.6922274490437905,
+          "log_loss": 0.526231586933136
+        }
+      }
+    },
+    "70_30": {
+      "RandomForest": {
+        "best_params": {
+          "clf__n_estimators": 150,
+          "clf__min_samples_split": 5,
+          "clf__min_samples_leaf": 6,
+          "clf__max_features": "sqrt",
+          "clf__max_depth": 4
+        },
+        "cv_best_roc_auc": 0.8322576712050396,
+        "test_metrics": {
+          "accuracy": 0.7532467532467533,
+          "precision": 0.62,
+          "recall": 0.7654320987654321,
+          "f1": 0.6850828729281768,
+          "roc_auc": 0.8353086419753086,
+          "pr_auc": 0.7182972759988607,
+          "log_loss": 0.4887145067853621
+        }
+      },
+      "XGBoost": {
+        "best_params": {
+          "clf__subsample": 0.85,
+          "clf__reg_lambda": 1.0,
+          "clf__reg_alpha": 0.5,
+          "clf__n_estimators": 100,
+          "clf__min_child_weight": 5,
+          "clf__max_depth": 3,
+          "clf__learning_rate": 0.02,
+          "clf__colsample_bytree": 0.85
+        },
+        "cv_best_roc_auc": 0.829930908351961,
+        "test_metrics": {
+          "accuracy": 0.7575757575757576,
+          "precision": 0.6262626262626263,
+          "recall": 0.7654320987654321,
+          "f1": 0.6888888888888889,
+          "roc_auc": 0.835761316872428,
+          "pr_auc": 0.7281488989029481,
+          "log_loss": 0.49909472465515137
+        }
+      }
+    }
+  }
+}
